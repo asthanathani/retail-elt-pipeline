@@ -33,6 +33,8 @@ flowchart LR
 
 ## Results on the real data
 
+![Airflow run: two loads succeeded, third skipped](docs/airflow_run.png)
+
 | Run | Raw rows | Clean | Quarantined | Inserted | Already present |
 |---|---|---|---|---|---|
 | 1: 2009–10 file | 525,461 | 511,880 | 13,581 | 511,880 | 0 |
