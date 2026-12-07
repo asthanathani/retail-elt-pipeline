@@ -1,0 +1,4 @@
+CREATE USER airflow WITH PASSWORD 'airflow';
+CREATE DATABASE airflow OWNER airflow;
+CREATE USER elt WITH PASSWORD 'elt';
+CREATE DATABASE warehouse OWNER elt;
